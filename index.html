@@ -1,33 +1,155 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SaharaStay Resorts — desert resorts | AlUla</title>
-<meta name="description" content="Luxury tents and villas under desert stars">
-<link rel="stylesheet" href="styles.css"></head><body>
-<header><div class="logo">SaharaStay<span>Resorts</span></div>
-<button id="cartBtn">Cart (0)</button></header>
-<main><section class="hero"><div class="badge">AlUla · Middle East</div>
-<p class="arabic" lang="ar" dir="rtl">واحة النجوم</p>
-<h1>Luxury tents and villas under desert stars</h1><p>SaharaStay Resorts — desert resorts. Prices in SAR. Book on WhatsApp, we reply within one working day.</p></section>
-<section class="slider" id="slider" aria-label="Featured slider"><div id="slides"></div>
-<button class="arrow" id="prev" aria-label="Previous">‹</button><button class="arrow" id="next" aria-label="Next">›</button>
-<div id="dots"></div></section>
-<div class="toolbar"><label>Price range <input id="priceRange" type="range" min="0" max="3900" value="3900" step="1"></label><span id="priceLabel"></span></div>
-<div class="toolbar"><input id="search" type="search" placeholder="Search…" aria-label="Search">
-<select id="sort" aria-label="Sort"><option value="featured">Featured</option><option value="low">Price: low to high</option>
-<option value="high">Price: high to low</option><option value="name">Name A–Z</option></select></div>
-<div class="toolbar" id="cats"></div><p id="count"></p>
-<section class="grid" id="grid"></section>
-<section class="testis"><h2>What customers say</h2>
-<p class="testi on">“Luxury quality and warm, professional service.” — Fatima, AlUla</p>
-<p class="testi">“Booked on WhatsApp in minutes, everything was perfect.” — Khalid, Dubai</p>
-<p class="testi">“A truly premium experience from start to finish.” — Sara, Riyadh</p></section>
-<section class="admin"><h2>Admin — add item</h2><p>Saved in this browser only (localStorage). Real shared admin needs a backend.</p>
-<form id="adminForm"><input id="aName" placeholder="Item name" required><input id="aCat" placeholder="Category">
-<input id="aPrice" type="number" min="0" step="0.01" placeholder="Price SAR"><input id="aDesc" placeholder="Short description">
-<button type="submit">Add item</button></form></section></main>
-<aside id="drawer"><h2>Your booking</h2><div id="cartItems"></div>
-<p id="cartTotal"></p><button id="checkout">Book on WhatsApp</button></aside>
-<div id="qv"><div id="qvCard"><button id="qvClose" aria-label="Close">×</button><div id="qvBody"></div></div></div>
-<footer><strong>SaharaStay Resorts</strong> · AlUla · WhatsApp: +92 301 2481127 ·
-Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a><br>Demo storefront — orders are confirmed on WhatsApp before payment.</footer>
-<script src="data.js"></script><script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SaharaStay Resorts — AlUla Desert Villas</title>
+<meta name="description" content="Luxury desert villas and suites in AlUla. Build your stay: villa, dates, guests and desert experiences, with a live total in SAR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Playfair+Display:ital,wght@1,400;1,500;1,600&family=Amiri:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="nav">
+  <a class="brand" href="#top">SAHARA<em>stay</em> <span class="ar" lang="ar">صحراء</span></a>
+  <nav id="nav-links">
+    <a href="#builder">Book</a>
+    <a href="#villas">Villas</a>
+    <a href="#story">AlUla</a>
+    <a href="#reserve">Reserve</a>
+  </nav>
+  <div class="nav-actions">
+    <a class="nav-cta" href="#builder">Stay <span id="nav-total">SAR 0</span></a>
+    <button id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <section class="hero" id="hero">
+    <img class="hero-img" id="hero-img" src="assets/hero.jpg" alt="Private pool villa beneath the sandstone cliffs of AlUla">
+    <div class="hero-shade" id="hero-shade"></div>
+    <div class="hero-text" id="hero-text">
+      <p class="eyebrow">AlUla · Saudi Arabia · <span class="ar" lang="ar">العلا</span></p>
+      <h1>SLEEP WHERE<br>THE <em>desert</em> <span class="ar big-ar" lang="ar">صحراء</span><br>WHISPERS.</h1>
+      <p class="hero-sub">Sandstone villas, private pools and nights under the Milky Way — build your stay and see the price as you go.</p>
+      <div class="hero-btns">
+        <a href="#builder" class="btn gold">Build your stay</a>
+        <a href="#villas" class="btn ghost">Explore villas</a>
+      </div>
+    </div>
+    <div class="hero-meta" id="hero-meta"><span>Check-in 15:00</span><span>Private pools</span><span>Demo prices in SAR</span></div>
+  </section>
+</div>
+
+<div class="marquee"><div class="marquee-track">
+  <span>AlUla sandstone</span><i>◆</i><span>Private pool villas</span><i>◆</i><span>Camel treks at dawn</span><i>◆</i><span>Stargazing nights</span><i>◆</i><span lang="ar">صحراء</span><i>◆</i>
+  <span>AlUla sandstone</span><i>◆</i><span>Private pool villas</span><i>◆</i><span>Camel treks at dawn</span><i>◆</i><span>Stargazing nights</span><i>◆</i><span lang="ar">صحراء</span><i>◆</i>
+</div></div>
+
+<section class="builder" id="builder">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Booking Builder · Demo prices</p>
+    <h2>BUILD <em>your stay.</em></h2>
+    <p>Choose a villa, your dates and who is coming. Add desert experiences — the total updates live. <span id="capacity-note"></span></p>
+  </div>
+  <div class="builder-grid">
+    <div class="builder-left">
+      <h3 class="step">01 — Villa type</h3>
+      <div class="villa-pills" id="villa-pills"></div>
+      <h3 class="step">02 — Dates &amp; guests</h3>
+      <div class="date-row">
+        <label>Check-in<input type="date" id="checkin"></label>
+        <label>Check-out<input type="date" id="checkout"></label>
+        <div class="guests-box">
+          <span class="guests-label">Guests</span>
+          <div class="stepper">
+            <button id="guest-minus" aria-label="Fewer guests">−</button>
+            <strong id="guest-count">2</strong>
+            <button id="guest-plus" aria-label="More guests">+</button>
+          </div>
+        </div>
+      </div>
+      <p class="field-note">Rate includes 2 guests. Each extra guest is SAR 250 per night.</p>
+      <h3 class="step">03 — Desert extras</h3>
+      <div class="extras" id="extras"></div>
+    </div>
+    <aside class="summary-panel reveal">
+      <img id="summary-img" src="assets/villa-dune.jpg" alt="Your chosen villa">
+      <div class="summary-body">
+        <p class="eyebrow small">Your stay · Live summary</p>
+        <h3 id="summary-villa">Dune Pool Villa</h3>
+        <p id="summary-dates" class="muted"></p>
+        <ul id="summary-lines"></ul>
+        <div class="progress"><div id="progress-bar"></div></div>
+        <p id="helper">Pick your dates to see the total.</p>
+        <div class="total-row"><span>Total · demo</span><strong id="summary-total">SAR 0</strong></div>
+        <button id="reserve-btn" class="btn gold full" disabled>Reserve on WhatsApp</button>
+        <p class="demo-note">Demo prices in SAR. This opens WhatsApp with your booking details — nothing is booked until the resort confirms availability.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="rail-sec" id="villas">
+  <div class="sec-head row reveal">
+    <div>
+      <p class="eyebrow">Villas &amp; Experiences</p>
+      <h2>STAY IN <em>the sandstone</em></h2>
+    </div>
+    <div class="rail-btns">
+      <button id="rail-prev" aria-label="Previous">←</button>
+      <button id="rail-next" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+  <p class="rail-hint">Drag or use the arrows · tap Select to add it to your stay</p>
+</section>
+
+<section class="story" id="story">
+  <div class="story-img reveal"><img src="assets/hegra.jpg" alt="The ancient carved tombs of Hegra near AlUla" loading="lazy"></div>
+  <div class="story-text reveal">
+    <p class="eyebrow">AlUla · <span lang="ar">العلا</span></p>
+    <h2>ANCIENT STONE.<br><em>Silent nights.</em></h2>
+    <p>SaharaStay sits in a private canyon minutes from Hegra, where Nabataean tombs have watched the desert for two thousand years. Days belong to the pool and the rock; nights belong to the stars.</p>
+    <p>Every villa faces the cliffs. Every dinner can be served on the sand. And every stay is confirmed personally by our team — never by a machine.</p>
+    <div class="stats">
+      <div><strong>14</strong><span>private villas</span></div>
+      <div><strong>2,000</strong><span>years of Hegra</span></div>
+      <div><strong>1</strong><span>unforgettable sky</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <figure class="reveal"><img src="assets/dinner.jpg" alt="Private dinner under lanterns in the desert" loading="lazy"><figcaption>Dinner on the sand</figcaption></figure>
+  <figure class="reveal"><img src="assets/stargazing.jpg" alt="Campfire and tents beneath the Milky Way" loading="lazy"><figcaption>Stargazing camp</figcaption></figure>
+  <figure class="reveal"><img src="assets/pool.jpg" alt="Poolside loungers beneath a shade sail" loading="lazy"><figcaption>The pool deck</figcaption></figure>
+</section>
+
+<section class="reserve" id="reserve">
+  <img class="reserve-bg" src="assets/tent-night.jpg" alt="" loading="lazy">
+  <div class="reserve-shade"></div>
+  <div class="reserve-card reveal">
+    <p class="eyebrow">Reservations</p>
+    <h2>RESERVE <em>your nights</em></h2>
+    <p id="reserve-summary">Build your stay above, then send it to us on WhatsApp.</p>
+    <form id="reserve-form">
+      <label>Your name<input required id="r-name" placeholder="Full name" autocomplete="name"></label>
+      <label>Notes for the resort (optional)<input id="r-notes" placeholder="Arrival time, occasion, requests…"></label>
+      <button class="btn gold full" type="submit" id="reserve-submit">Send booking on WhatsApp</button>
+      <p class="demo-note">Demo prices in SAR. Nothing is booked or charged until SaharaStay Resorts confirms your dates on WhatsApp.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">SAHARA<em>stay</em> <span class="ar" lang="ar">صحراء</span></div>
+  <p>AlUla, Saudi Arabia · Check-in 15:00 · Check-out 12:00</p>
+  <p><a href="https://wa.me/923012481127">WhatsApp 0301-2481127</a> · <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></p>
+  <p class="fine">Demo website — prices shown in SAR are sample prices.</p>
+</footer>
+
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
