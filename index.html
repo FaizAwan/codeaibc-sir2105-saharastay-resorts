@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SaharaStay Resorts — desert resorts | AlUla</title>
+<meta name="description" content="Luxury tents and villas under desert stars">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="logo">SaharaStay<span>Resorts</span></div>
+<button id="cartBtn">Cart (0)</button></header>
+<main><section class="hero"><div class="badge">AlUla · Middle East</div>
+<p class="arabic" lang="ar" dir="rtl">واحة النجوم</p>
+<h1>Luxury tents and villas under desert stars</h1><p>SaharaStay Resorts — desert resorts. Prices in SAR. Book on WhatsApp, we reply within one working day.</p></section>
+<section class="slider" id="slider" aria-label="Featured slider"><div id="slides"></div>
+<button class="arrow" id="prev" aria-label="Previous">‹</button><button class="arrow" id="next" aria-label="Next">›</button>
+<div id="dots"></div></section>
+<div class="toolbar"><label>Price range <input id="priceRange" type="range" min="0" max="3900" value="3900" step="1"></label><span id="priceLabel"></span></div>
+<div class="toolbar"><input id="search" type="search" placeholder="Search…" aria-label="Search">
+<select id="sort" aria-label="Sort"><option value="featured">Featured</option><option value="low">Price: low to high</option>
+<option value="high">Price: high to low</option><option value="name">Name A–Z</option></select></div>
+<div class="toolbar" id="cats"></div><p id="count"></p>
+<section class="grid" id="grid"></section>
+<section class="testis"><h2>What customers say</h2>
+<p class="testi on">“Luxury quality and warm, professional service.” — Fatima, AlUla</p>
+<p class="testi">“Booked on WhatsApp in minutes, everything was perfect.” — Khalid, Dubai</p>
+<p class="testi">“A truly premium experience from start to finish.” — Sara, Riyadh</p></section>
+<section class="admin"><h2>Admin — add item</h2><p>Saved in this browser only (localStorage). Real shared admin needs a backend.</p>
+<form id="adminForm"><input id="aName" placeholder="Item name" required><input id="aCat" placeholder="Category">
+<input id="aPrice" type="number" min="0" step="0.01" placeholder="Price SAR"><input id="aDesc" placeholder="Short description">
+<button type="submit">Add item</button></form></section></main>
+<aside id="drawer"><h2>Your booking</h2><div id="cartItems"></div>
+<p id="cartTotal"></p><button id="checkout">Book on WhatsApp</button></aside>
+<div id="qv"><div id="qvCard"><button id="qvClose" aria-label="Close">×</button><div id="qvBody"></div></div></div>
+<footer><strong>SaharaStay Resorts</strong> · AlUla · WhatsApp: +92 301 2481127 ·
+Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a><br>Demo storefront — orders are confirmed on WhatsApp before payment.</footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
